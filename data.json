@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-07T14:50:29Z",
- "content_hash": "a7a7626fee9f463dacf7498c8300665350a0d1cbc1743f35a639be8c174274a7",
+ "generated_at": "2026-12-07T15:20:29Z",
+ "content_hash": "02245909385107ed001b4d6e380bd1ef5d60573f27ddb75600d67e30a04b5ae5",
  "account": "Exness cent (real)",
  "source": "broker-verified deals, Exness MT5 real cent account (USC / 100 = USD)",
  "tz": "UTC",
@@ -11,22 +11,22 @@
    "market": "XAUUSD",
    "desc": "ذهب، جلستا لندن ونيويورك",
    "stats": {
-    "net_pl": 13.78,
-    "trades": 37,
-    "wins": 17,
+    "net_pl": 17.23,
+    "trades": 38,
+    "wins": 18,
     "losses": 20,
-    "win_rate": 45.9,
-    "profit_factor": 1.16,
-    "avg_win": 6.02,
+    "win_rate": 47.4,
+    "profit_factor": 1.19,
+    "avg_win": 5.88,
     "avg_loss": -4.43,
     "best": 13.12,
     "worst": -5.0,
     "max_dd": 31.21,
-    "dd_now": 9.97,
-    "loss_streak_now": 2,
+    "dd_now": 6.52,
+    "loss_streak_now": 0,
     "loss_streak_max": 6,
-    "open_pl": 3.3,
-    "open_count": 1,
+    "open_pl": 0,
+    "open_count": 0,
     "first_trade": "2026-11-09"
    },
    "monthly": [
@@ -38,9 +38,9 @@
     },
     {
      "month": "2026-12",
-     "pl": 11.57,
-     "trades": 8,
-     "wins": 5
+     "pl": 15.02,
+     "trades": 9,
+     "wins": 6
     }
    ],
    "curve": [
@@ -265,9 +265,23 @@
      "date": "2026-12-07",
      "pl": -4.99,
      "cum": 13.78
+    },
+    {
+     "i": 38,
+     "date": "2026-12-07",
+     "pl": 3.45,
+     "cum": 17.23
     }
    ],
    "trades": [
+    {
+     "ticket": 226958661,
+     "symbol": "XAUUSDc",
+     "dir": "LONG",
+     "opened": "2026-12-07 13:45",
+     "closed": "2026-12-07 14:50",
+     "pl": 3.45
+    },
     {
      "ticket": 227048059,
      "symbol": "XAUUSDc",
@@ -565,15 +579,7 @@
      "pl": 5.29
     }
    ],
-   "open_trades": [
-    {
-     "ticket": 226958661,
-     "symbol": "XAUUSDc",
-     "dir": "LONG",
-     "opened": "2026-12-07 13:45",
-     "pl": 3.3
-    }
-   ]
+   "open_trades": []
   },
   {
    "key": "S9",

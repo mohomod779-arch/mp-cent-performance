@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-08T14:50:29Z",
- "content_hash": "b78c285470345aa516c1c3ae942f318eaf939477a97d93e61d02f27a66e26a29",
+ "generated_at": "2026-12-08T15:20:29Z",
+ "content_hash": "8a0b32d9e3618a1462d0fe0253a9338b325b600d31f2ad76633085416279c4d9",
  "account": "Exness cent (real)",
  "source": "broker-verified deals, Exness MT5 real cent account (USC / 100 = USD)",
  "tz": "UTC",
@@ -955,22 +955,22 @@
    "market": "NAS100",
    "desc": "كسر نطاق ما قبل افتتاح نيويورك",
    "stats": {
-    "net_pl": -7.22,
-    "trades": 20,
+    "net_pl": -9.18,
+    "trades": 21,
     "wins": 4,
-    "losses": 16,
-    "win_rate": 20.0,
-    "profit_factor": 0.74,
+    "losses": 17,
+    "win_rate": 19.0,
+    "profit_factor": 0.69,
     "avg_win": 5.12,
-    "avg_loss": -1.73,
+    "avg_loss": -1.75,
     "best": 8.85,
     "worst": -2.26,
     "max_dd": 20.58,
-    "dd_now": 18.21,
-    "loss_streak_now": 2,
+    "dd_now": 20.17,
+    "loss_streak_now": 3,
     "loss_streak_max": 9,
-    "open_pl": 5.74,
-    "open_count": 1,
+    "open_pl": 0,
+    "open_count": 0,
     "first_trade": "2026-11-09"
    },
    "monthly": [
@@ -982,8 +982,8 @@
     },
     {
      "month": "2026-12",
-     "pl": -1.72,
-     "trades": 5,
+     "pl": -3.68,
+     "trades": 6,
      "wins": 1
     }
    ],
@@ -1107,9 +1107,23 @@
      "date": "2026-12-07",
      "pl": -1.84,
      "cum": -7.22
+    },
+    {
+     "i": 21,
+     "date": "2026-12-08",
+     "pl": -1.96,
+     "cum": -9.18
     }
    ],
    "trades": [
+    {
+     "ticket": 230825090,
+     "symbol": "USTECc",
+     "dir": "LONG",
+     "opened": "2026-12-08 14:40",
+     "closed": "2026-12-08 14:59",
+     "pl": -1.96
+    },
     {
      "ticket": 227185624,
      "symbol": "USTECc",
@@ -1271,15 +1285,7 @@
      "pl": 8.85
     }
    ],
-   "open_trades": [
-    {
-     "ticket": 230825090,
-     "symbol": "USTECc",
-     "dir": "LONG",
-     "opened": "2026-12-08 14:40",
-     "pl": 5.74
-    }
-   ]
+   "open_trades": []
   },
   {
    "key": "S12G",

@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-09T20:20:29Z",
- "content_hash": "06f4e64476d5087af24408ade3631d9c1a64c64e210578a0b7a6b471822f8acc",
+ "generated_at": "2026-12-09T20:50:29Z",
+ "content_hash": "f05c2672392a193913bc2e915a6373658bbd2e025b58e696a45e91985e0eca6a",
  "account": "Exness cent (real)",
  "source": "broker-verified deals, Exness MT5 real cent account (USC / 100 = USD)",
  "tz": "UTC",
@@ -643,22 +643,22 @@
    "market": "NAS100 / FX",
    "desc": "مناطق دعم ومقاومة جديدة على فريم 15 دقيقة",
    "stats": {
-    "net_pl": -26.74,
-    "trades": 16,
+    "net_pl": -31.7,
+    "trades": 17,
     "wins": 4,
-    "losses": 12,
-    "win_rate": 25.0,
-    "profit_factor": 0.46,
+    "losses": 13,
+    "win_rate": 23.5,
+    "profit_factor": 0.42,
     "avg_win": 5.62,
-    "avg_loss": -4.1,
+    "avg_loss": -4.17,
     "best": 10.8,
     "worst": -5.41,
-    "max_dd": 26.74,
-    "dd_now": 26.74,
-    "loss_streak_now": 2,
+    "max_dd": 31.7,
+    "dd_now": 31.7,
+    "loss_streak_now": 3,
     "loss_streak_max": 4,
-    "open_pl": -3.18,
-    "open_count": 1,
+    "open_pl": 0,
+    "open_count": 0,
     "first_trade": "2026-11-10"
    },
    "monthly": [
@@ -670,8 +670,8 @@
     },
     {
      "month": "2026-12",
-     "pl": -2.79,
-     "trades": 3,
+     "pl": -7.75,
+     "trades": 4,
      "wins": 1
     }
    ],
@@ -771,9 +771,23 @@
      "date": "2026-12-09",
      "pl": -4.99,
      "cum": -26.74
+    },
+    {
+     "i": 17,
+     "date": "2026-12-09",
+     "pl": -4.96,
+     "cum": -31.7
     }
    ],
    "trades": [
+    {
+     "ticket": 235410559,
+     "symbol": "USTECc",
+     "dir": "LONG",
+     "opened": "2026-12-09 19:35",
+     "closed": "2026-12-09 20:21",
+     "pl": -4.96
+    },
     {
      "ticket": 232776248,
      "symbol": "USDJPYc",
@@ -903,15 +917,7 @@
      "pl": -1.55
     }
    ],
-   "open_trades": [
-    {
-     "ticket": 235410559,
-     "symbol": "USTECc",
-     "dir": "LONG",
-     "opened": "2026-12-09 19:35",
-     "pl": -3.18
-    }
-   ]
+   "open_trades": []
   },
   {
    "key": "I3",

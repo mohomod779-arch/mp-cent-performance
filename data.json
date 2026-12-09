@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-09T19:50:29Z",
- "content_hash": "554256a6eb2d2a82033372bb2ea971f5d005adaa4baf3bfec9e8aeec0675b4cb",
+ "generated_at": "2026-12-09T20:20:29Z",
+ "content_hash": "06f4e64476d5087af24408ade3631d9c1a64c64e210578a0b7a6b471822f8acc",
  "account": "Exness cent (real)",
  "source": "broker-verified deals, Exness MT5 real cent account (USC / 100 = USD)",
  "tz": "UTC",
@@ -657,7 +657,7 @@
     "dd_now": 26.74,
     "loss_streak_now": 2,
     "loss_streak_max": 4,
-    "open_pl": 2.94,
+    "open_pl": -3.18,
     "open_count": 1,
     "first_trade": "2026-11-10"
    },
@@ -909,7 +909,7 @@
      "symbol": "USTECc",
      "dir": "LONG",
      "opened": "2026-12-09 19:35",
-     "pl": 2.94
+     "pl": -3.18
     }
    ]
   },

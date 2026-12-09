@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-09T13:50:29Z",
- "content_hash": "af9585379df196e3ac46258ee63435d050c94b933c05dbd409502c82d8ee6e63",
+ "generated_at": "2026-12-09T14:20:29Z",
+ "content_hash": "3d302cb252e5c044ec72bf09376d89d3ec253c5dfaf7614537d2adce96511442",
  "account": "Exness cent (real)",
  "source": "broker-verified deals, Exness MT5 real cent account (USC / 100 = USD)",
  "tz": "UTC",
@@ -11,19 +11,19 @@
    "market": "XAUUSD",
    "desc": "ذهب، جلستا لندن ونيويورك",
    "stats": {
-    "net_pl": 31.44,
-    "trades": 40,
+    "net_pl": 26.49,
+    "trades": 41,
     "wins": 20,
-    "losses": 20,
-    "win_rate": 50.0,
-    "profit_factor": 1.35,
+    "losses": 21,
+    "win_rate": 48.8,
+    "profit_factor": 1.28,
     "avg_win": 6.0,
-    "avg_loss": -4.43,
+    "avg_loss": -4.46,
     "best": 13.12,
     "worst": -5.0,
     "max_dd": 31.21,
-    "dd_now": 0.0,
-    "loss_streak_now": 0,
+    "dd_now": 4.95,
+    "loss_streak_now": 1,
     "loss_streak_max": 6,
     "open_pl": 0,
     "open_count": 0,
@@ -38,8 +38,8 @@
     },
     {
      "month": "2026-12",
-     "pl": 29.23,
-     "trades": 11,
+     "pl": 24.28,
+     "trades": 12,
      "wins": 8
     }
    ],
@@ -283,9 +283,23 @@
      "date": "2026-12-09",
      "pl": 2.96,
      "cum": 31.44
+    },
+    {
+     "i": 41,
+     "date": "2026-12-09",
+     "pl": -4.95,
+     "cum": 26.49
     }
    ],
    "trades": [
+    {
+     "ticket": 233975603,
+     "symbol": "XAUUSDc",
+     "dir": "SHORT",
+     "opened": "2026-12-09 13:55",
+     "closed": "2026-12-09 14:17",
+     "pl": -4.95
+    },
     {
      "ticket": 233180183,
      "symbol": "XAUUSDc",

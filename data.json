@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-09T06:20:29Z",
- "content_hash": "fcd0c9f0b70812766bce8ed670297b9e3b360ba0eb3b1471b0e120eb234972cc",
+ "generated_at": "2026-12-09T06:50:29Z",
+ "content_hash": "eb783b4277d8a0fed1003684c0f4e3995342a56cdc4877eae907ec394de88c53",
  "account": "Exness cent (real)",
  "source": "broker-verified deals, Exness MT5 real cent account (USC / 100 = USD)",
  "tz": "UTC",
@@ -601,22 +601,22 @@
    "market": "NAS100 / FX",
    "desc": "مناطق دعم ومقاومة جديدة على فريم 15 دقيقة",
    "stats": {
-    "net_pl": -21.75,
-    "trades": 15,
+    "net_pl": -26.74,
+    "trades": 16,
     "wins": 4,
-    "losses": 11,
-    "win_rate": 26.7,
-    "profit_factor": 0.51,
+    "losses": 12,
+    "win_rate": 25.0,
+    "profit_factor": 0.46,
     "avg_win": 5.62,
-    "avg_loss": -4.02,
+    "avg_loss": -4.1,
     "best": 10.8,
     "worst": -5.41,
-    "max_dd": 23.95,
-    "dd_now": 21.75,
-    "loss_streak_now": 1,
+    "max_dd": 26.74,
+    "dd_now": 26.74,
+    "loss_streak_now": 2,
     "loss_streak_max": 4,
-    "open_pl": -3.49,
-    "open_count": 1,
+    "open_pl": 0,
+    "open_count": 0,
     "first_trade": "2026-11-10"
    },
    "monthly": [
@@ -628,8 +628,8 @@
     },
     {
      "month": "2026-12",
-     "pl": 2.2,
-     "trades": 2,
+     "pl": -2.79,
+     "trades": 3,
      "wins": 1
     }
    ],
@@ -723,9 +723,23 @@
      "date": "2026-12-02",
      "pl": -4.99,
      "cum": -21.75
+    },
+    {
+     "i": 16,
+     "date": "2026-12-09",
+     "pl": -4.99,
+     "cum": -26.74
     }
    ],
    "trades": [
+    {
+     "ticket": 232776248,
+     "symbol": "USDJPYc",
+     "dir": "SHORT",
+     "opened": "2026-12-09 05:50",
+     "closed": "2026-12-09 06:32",
+     "pl": -4.99
+    },
     {
      "ticket": 210643012,
      "symbol": "USDJPYc",
@@ -847,15 +861,7 @@
      "pl": -1.55
     }
    ],
-   "open_trades": [
-    {
-     "ticket": 232776248,
-     "symbol": "USDJPYc",
-     "dir": "SHORT",
-     "opened": "2026-12-09 05:50",
-     "pl": -3.49
-    }
-   ]
+   "open_trades": []
   },
   {
    "key": "I3",
@@ -1315,7 +1321,7 @@
     "dd_now": 5.54,
     "loss_streak_now": 0,
     "loss_streak_max": 3,
-    "open_pl": -0.32,
+    "open_pl": -0.51,
     "open_count": 1,
     "first_trade": "2026-11-09"
    },
@@ -1595,7 +1601,7 @@
      "symbol": "XAUUSDc",
      "dir": "LONG",
      "opened": "2026-12-08 21:00",
-     "pl": -0.32
+     "pl": -0.51
     }
    ]
   }

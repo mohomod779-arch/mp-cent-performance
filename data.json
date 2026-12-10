@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-10T14:50:29Z",
- "content_hash": "b1dcd801acf2a1f7928597b4119b1d0e7a7efc6148dcd2eb41ae043c60de5f1c",
+ "generated_at": "2026-12-10T15:20:29Z",
+ "content_hash": "902dfea238d14b4716a706690808fbf4873f39400ba49056cad7d235440f6523",
  "account": "Exness cent (real)",
  "source": "broker-verified deals, Exness MT5 real cent account (USC / 100 = USD)",
  "tz": "UTC",
@@ -25,7 +25,7 @@
     "dd_now": 9.89,
     "loss_streak_now": 2,
     "loss_streak_max": 6,
-    "open_pl": -1.49,
+    "open_pl": 6.64,
     "open_count": 2,
     "first_trade": "2026-11-09"
    },
@@ -641,14 +641,14 @@
      "symbol": "XAUUSDc",
      "dir": "SHORT",
      "opened": "2026-12-10 13:50",
-     "pl": -0.55
+     "pl": 3.84
     },
     {
      "ticket": 238763595,
      "symbol": "XAUUSDc",
      "dir": "SHORT",
      "opened": "2026-12-10 14:40",
-     "pl": -0.94
+     "pl": 2.8
     }
    ]
   },
@@ -1054,22 +1054,22 @@
    "market": "NAS100",
    "desc": "كسر نطاق ما قبل افتتاح نيويورك",
    "stats": {
-    "net_pl": -11.21,
-    "trades": 22,
+    "net_pl": -13.18,
+    "trades": 23,
     "wins": 4,
-    "losses": 18,
-    "win_rate": 18.2,
-    "profit_factor": 0.65,
+    "losses": 19,
+    "win_rate": 17.4,
+    "profit_factor": 0.61,
     "avg_win": 5.12,
-    "avg_loss": -1.76,
+    "avg_loss": -1.77,
     "best": 8.85,
     "worst": -2.26,
-    "max_dd": 22.2,
-    "dd_now": 22.2,
-    "loss_streak_now": 4,
+    "max_dd": 24.17,
+    "dd_now": 24.17,
+    "loss_streak_now": 5,
     "loss_streak_max": 9,
-    "open_pl": -0.03,
-    "open_count": 1,
+    "open_pl": 0,
+    "open_count": 0,
     "first_trade": "2026-11-09"
    },
    "monthly": [
@@ -1081,8 +1081,8 @@
     },
     {
      "month": "2026-12",
-     "pl": -5.71,
-     "trades": 7,
+     "pl": -7.68,
+     "trades": 8,
      "wins": 1
     }
    ],
@@ -1218,9 +1218,23 @@
      "date": "2026-12-09",
      "pl": -2.03,
      "cum": -11.21
+    },
+    {
+     "i": 23,
+     "date": "2026-12-10",
+     "pl": -1.97,
+     "cum": -13.18
     }
    ],
    "trades": [
+    {
+     "ticket": 238757371,
+     "symbol": "USTECc",
+     "dir": "LONG",
+     "opened": "2026-12-10 14:40",
+     "closed": "2026-12-10 15:02",
+     "pl": -1.97
+    },
     {
      "ticket": 234104297,
      "symbol": "USTECc",
@@ -1398,15 +1412,7 @@
      "pl": 8.85
     }
    ],
-   "open_trades": [
-    {
-     "ticket": 238757371,
-     "symbol": "USTECc",
-     "dir": "LONG",
-     "opened": "2026-12-10 14:40",
-     "pl": -0.03
-    }
-   ]
+   "open_trades": []
   },
   {
    "key": "S12G",

@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-10T15:20:29Z",
- "content_hash": "902dfea238d14b4716a706690808fbf4873f39400ba49056cad7d235440f6523",
+ "generated_at": "2026-12-10T15:50:29Z",
+ "content_hash": "6084beab25fca0d58a25c06cee17d967dab439c025a0c6507662c3b234f515c8",
  "account": "Exness cent (real)",
  "source": "broker-verified deals, Exness MT5 real cent account (USC / 100 = USD)",
  "tz": "UTC",
@@ -11,22 +11,22 @@
    "market": "XAUUSD",
    "desc": "ذهب، جلستا لندن ونيويورك",
    "stats": {
-    "net_pl": 21.55,
-    "trades": 42,
-    "wins": 20,
+    "net_pl": 29.21,
+    "trades": 43,
+    "wins": 21,
     "losses": 22,
-    "win_rate": 47.6,
-    "profit_factor": 1.22,
-    "avg_win": 6.0,
+    "win_rate": 48.8,
+    "profit_factor": 1.3,
+    "avg_win": 6.08,
     "avg_loss": -4.48,
     "best": 13.12,
     "worst": -5.0,
     "max_dd": 31.21,
-    "dd_now": 9.89,
-    "loss_streak_now": 2,
+    "dd_now": 2.23,
+    "loss_streak_now": 0,
     "loss_streak_max": 6,
-    "open_pl": 6.64,
-    "open_count": 2,
+    "open_pl": 4.41,
+    "open_count": 1,
     "first_trade": "2026-11-09"
    },
    "monthly": [
@@ -38,9 +38,9 @@
     },
     {
      "month": "2026-12",
-     "pl": 19.34,
-     "trades": 13,
-     "wins": 8
+     "pl": 27.0,
+     "trades": 14,
+     "wins": 9
     }
    ],
    "curve": [
@@ -295,9 +295,23 @@
      "date": "2026-12-09",
      "pl": -4.94,
      "cum": 21.55
+    },
+    {
+     "i": 43,
+     "date": "2026-12-10",
+     "pl": 7.66,
+     "cum": 29.21
     }
    ],
    "trades": [
+    {
+     "ticket": 238480617,
+     "symbol": "XAUUSDc",
+     "dir": "SHORT",
+     "opened": "2026-12-10 13:50",
+     "closed": "2026-12-10 15:31",
+     "pl": 7.66
+    },
     {
      "ticket": 234591845,
      "symbol": "XAUUSDc",
@@ -637,18 +651,11 @@
    ],
    "open_trades": [
     {
-     "ticket": 238480617,
-     "symbol": "XAUUSDc",
-     "dir": "SHORT",
-     "opened": "2026-12-10 13:50",
-     "pl": 3.84
-    },
-    {
      "ticket": 238763595,
      "symbol": "XAUUSDc",
      "dir": "SHORT",
      "opened": "2026-12-10 14:40",
-     "pl": 2.8
+     "pl": 4.41
     }
    ]
   },

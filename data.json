@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-11T15:20:29Z",
- "content_hash": "3c2a30e6b8b30bbdfd6c8ed5d55f4490eed89054353dd85c9ba1057f69e9f4dc",
+ "generated_at": "2026-12-11T15:50:29Z",
+ "content_hash": "7fecef73869d4316b71947cca8298483da723098059206f30b8ba3fae14e5137",
  "account": "Exness cent (real)",
  "source": "broker-verified deals, Exness MT5 real cent account (USC / 100 = USD)",
  "tz": "UTC",
@@ -981,19 +981,19 @@
    "market": "NAS100",
    "desc": "ناسداك، صفقات يومية قليلة",
    "stats": {
-    "net_pl": 16.56,
-    "trades": 4,
+    "net_pl": 11.73,
+    "trades": 5,
     "wins": 3,
-    "losses": 1,
-    "win_rate": 75.0,
-    "profit_factor": 4.29,
+    "losses": 2,
+    "win_rate": 60.0,
+    "profit_factor": 2.19,
     "avg_win": 7.2,
-    "avg_loss": -5.03,
+    "avg_loss": -4.93,
     "best": 9.77,
     "worst": -5.03,
     "max_dd": 5.03,
-    "dd_now": 0.0,
-    "loss_streak_now": 0,
+    "dd_now": 4.83,
+    "loss_streak_now": 1,
     "loss_streak_max": 1,
     "open_pl": 0,
     "open_count": 0,
@@ -1008,8 +1008,8 @@
     },
     {
      "month": "2026-12",
-     "pl": 3.72,
-     "trades": 1,
+     "pl": -1.11,
+     "trades": 2,
      "wins": 1
     }
    ],
@@ -1037,9 +1037,23 @@
      "date": "2026-12-07",
      "pl": 3.72,
      "cum": 16.56
+    },
+    {
+     "i": 5,
+     "date": "2026-12-11",
+     "pl": -4.83,
+     "cum": 11.73
     }
    ],
    "trades": [
+    {
+     "ticket": 242680146,
+     "symbol": "USTECc",
+     "dir": "SHORT",
+     "opened": "2026-12-11 15:20",
+     "closed": "2026-12-11 15:23",
+     "pl": -4.83
+    },
     {
      "ticket": 227527403,
      "symbol": "USTECc",

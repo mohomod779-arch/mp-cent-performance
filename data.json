@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-14T14:20:29Z",
- "content_hash": "c942a6f6a6897c6ecfabc8971b74a67dff9736b85da431045906dba5a9af114f",
+ "generated_at": "2026-12-14T14:50:29Z",
+ "content_hash": "3ca6d0dd639457fc8c418969a71f5aa1e7769cbc2219e9a1ab00f24abd159680",
  "account": "Exness cent (real)",
  "source": "broker-verified deals, Exness MT5 real cent account (USC / 100 = USD)",
  "tz": "UTC",
@@ -1151,8 +1151,8 @@
     "dd_now": 26.22,
     "loss_streak_now": 6,
     "loss_streak_max": 9,
-    "open_pl": 0,
-    "open_count": 0,
+    "open_pl": 4.99,
+    "open_count": 1,
     "first_trade": "2026-11-09"
    },
    "monthly": [
@@ -1509,7 +1509,15 @@
      "pl": 8.85
     }
    ],
-   "open_trades": []
+   "open_trades": [
+    {
+     "ticket": 247035664,
+     "symbol": "USTECc",
+     "dir": "LONG",
+     "opened": "2026-12-14 14:35",
+     "pl": 4.99
+    }
+   ]
   },
   {
    "key": "S12G",
@@ -1517,22 +1525,22 @@
    "market": "XAUUSD",
    "desc": "ذهب، صفقة ليلية",
    "stats": {
-    "net_pl": -5.05,
-    "trades": 21,
+    "net_pl": -6.61,
+    "trades": 22,
     "wins": 10,
-    "losses": 11,
-    "win_rate": 47.6,
-    "profit_factor": 0.83,
+    "losses": 12,
+    "win_rate": 45.5,
+    "profit_factor": 0.79,
     "avg_win": 2.42,
-    "avg_loss": -2.66,
+    "avg_loss": -2.57,
     "best": 11.4,
     "worst": -4.99,
     "max_dd": 11.81,
-    "dd_now": 7.06,
-    "loss_streak_now": 0,
+    "dd_now": 8.62,
+    "loss_streak_now": 1,
     "loss_streak_max": 3,
-    "open_pl": -1.21,
-    "open_count": 1,
+    "open_pl": 0,
+    "open_count": 0,
     "first_trade": "2026-11-09"
    },
    "monthly": [
@@ -1544,8 +1552,8 @@
     },
     {
      "month": "2026-12",
-     "pl": 1.36,
-     "trades": 9,
+     "pl": -0.2,
+     "trades": 10,
      "wins": 6
     }
    ],
@@ -1675,9 +1683,23 @@
      "date": "2026-12-11",
      "pl": 1.99,
      "cum": -5.05
+    },
+    {
+     "i": 22,
+     "date": "2026-12-14",
+     "pl": -1.56,
+     "cum": -6.61
     }
    ],
    "trades": [
+    {
+     "ticket": 243296515,
+     "symbol": "XAUUSDc",
+     "dir": "LONG",
+     "opened": "2026-12-11 21:00",
+     "closed": "2026-12-14 14:30",
+     "pl": -1.56
+    },
     {
      "ticket": 240155478,
      "symbol": "XAUUSDc",
@@ -1847,15 +1869,7 @@
      "pl": -2.74
     }
    ],
-   "open_trades": [
-    {
-     "ticket": 243296515,
-     "symbol": "XAUUSDc",
-     "dir": "LONG",
-     "opened": "2026-12-11 21:00",
-     "pl": -1.21
-    }
-   ]
+   "open_trades": []
   }
  ]
 }

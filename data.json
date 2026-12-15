@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-15T11:20:29Z",
- "content_hash": "a45672c50b8e048b446681009cd4b0b05f4f65da5144102c5b50befe358be6c8",
+ "generated_at": "2026-12-15T11:50:29Z",
+ "content_hash": "8a74000e4b8f9c1617e8447075cfd56cbbebec9bea5aaf28ae17137529cf881b",
  "account": "Exness cent (real)",
  "source": "broker-verified deals, Exness MT5 real cent account (USC / 100 = USD)",
  "tz": "UTC",
@@ -11,22 +11,22 @@
    "market": "XAUUSD",
    "desc": "ذهب، جلستا لندن ونيويورك",
    "stats": {
-    "net_pl": 23.67,
-    "trades": 49,
+    "net_pl": 18.73,
+    "trades": 50,
     "wins": 23,
-    "losses": 26,
-    "win_rate": 46.9,
-    "profit_factor": 1.2,
+    "losses": 27,
+    "win_rate": 46.0,
+    "profit_factor": 1.15,
     "avg_win": 6.16,
-    "avg_loss": -4.54,
+    "avg_loss": -4.56,
     "best": 13.12,
     "worst": -5.0,
     "max_dd": 31.21,
-    "dd_now": 14.7,
-    "loss_streak_now": 3,
+    "dd_now": 19.64,
+    "loss_streak_now": 4,
     "loss_streak_max": 6,
-    "open_pl": -2.68,
-    "open_count": 1,
+    "open_pl": 0,
+    "open_count": 0,
     "first_trade": "2026-11-09"
    },
    "monthly": [
@@ -38,8 +38,8 @@
     },
     {
      "month": "2026-12",
-     "pl": 21.46,
-     "trades": 20,
+     "pl": 16.52,
+     "trades": 21,
      "wins": 11
     }
    ],
@@ -337,9 +337,23 @@
      "date": "2026-12-15",
      "pl": -4.98,
      "cum": 23.67
+    },
+    {
+     "i": 50,
+     "date": "2026-12-15",
+     "pl": -4.94,
+     "cum": 18.73
     }
    ],
    "trades": [
+    {
+     "ticket": 249397417,
+     "symbol": "XAUUSDc",
+     "dir": "LONG",
+     "opened": "2026-12-15 09:50",
+     "closed": "2026-12-15 11:25",
+     "pl": -4.94
+    },
     {
      "ticket": 249231030,
      "symbol": "XAUUSDc",
@@ -733,15 +747,7 @@
      "pl": 5.29
     }
    ],
-   "open_trades": [
-    {
-     "ticket": 249397417,
-     "symbol": "XAUUSDc",
-     "dir": "LONG",
-     "opened": "2026-12-15 09:50",
-     "pl": -2.68
-    }
-   ]
+   "open_trades": []
   },
   {
    "key": "S9",
@@ -1567,7 +1573,7 @@
     "dd_now": 8.62,
     "loss_streak_now": 1,
     "loss_streak_max": 3,
-    "open_pl": 2.25,
+    "open_pl": 2.03,
     "open_count": 1,
     "first_trade": "2026-11-09"
    },
@@ -1903,7 +1909,7 @@
      "symbol": "XAUUSDc",
      "dir": "LONG",
      "opened": "2026-12-14 21:00",
-     "pl": 2.25
+     "pl": 2.03
     }
    ]
   }

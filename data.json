@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-15T13:20:29Z",
- "content_hash": "5dae6558d7e9a2984dc72c6ba752eba1d69b114bfbc0e449631856c50f905e60",
+ "generated_at": "2026-12-15T13:50:29Z",
+ "content_hash": "4867bda9b2b74823b5c847211a5f3af81bf9beb1b9bf5f9c4679082421e97dbf",
  "account": "Exness cent (real)",
  "source": "broker-verified deals, Exness MT5 real cent account (USC / 100 = USD)",
  "tz": "UTC",
@@ -11,19 +11,19 @@
    "market": "XAUUSD",
    "desc": "ذهب، جلستا لندن ونيويورك",
    "stats": {
-    "net_pl": 18.73,
-    "trades": 50,
-    "wins": 23,
+    "net_pl": 31.79,
+    "trades": 51,
+    "wins": 24,
     "losses": 27,
-    "win_rate": 46.0,
-    "profit_factor": 1.15,
-    "avg_win": 6.16,
+    "win_rate": 47.1,
+    "profit_factor": 1.26,
+    "avg_win": 6.45,
     "avg_loss": -4.56,
     "best": 13.12,
     "worst": -5.0,
     "max_dd": 31.21,
-    "dd_now": 19.64,
-    "loss_streak_now": 4,
+    "dd_now": 6.58,
+    "loss_streak_now": 0,
     "loss_streak_max": 6,
     "open_pl": 0,
     "open_count": 0,
@@ -38,9 +38,9 @@
     },
     {
      "month": "2026-12",
-     "pl": 16.52,
-     "trades": 21,
-     "wins": 11
+     "pl": 29.58,
+     "trades": 22,
+     "wins": 12
     }
    ],
    "curve": [
@@ -343,9 +343,23 @@
      "date": "2026-12-15",
      "pl": -4.94,
      "cum": 18.73
+    },
+    {
+     "i": 51,
+     "date": "2026-12-15",
+     "pl": 13.06,
+     "cum": 31.79
     }
    ],
    "trades": [
+    {
+     "ticket": 249894236,
+     "symbol": "XAUUSDc",
+     "dir": "SHORT",
+     "opened": "2026-12-15 13:25",
+     "closed": "2026-12-15 13:37",
+     "pl": 13.06
+    },
     {
      "ticket": 249397417,
      "symbol": "XAUUSDc",
@@ -1573,7 +1587,7 @@
     "dd_now": 8.62,
     "loss_streak_now": 1,
     "loss_streak_max": 3,
-    "open_pl": 2.9,
+    "open_pl": 1.47,
     "open_count": 1,
     "first_trade": "2026-11-09"
    },
@@ -1909,7 +1923,7 @@
      "symbol": "XAUUSDc",
      "dir": "LONG",
      "opened": "2026-12-14 21:00",
-     "pl": 2.9
+     "pl": 1.47
     }
    ]
   }

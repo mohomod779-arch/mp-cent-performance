@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-17T00:50:29Z",
- "content_hash": "e1f183a91d32f122db035c731380d9ac09e2ea9db16814f0459eeb55f1e3faa5",
+ "generated_at": "2026-12-17T01:03:20Z",
+ "content_hash": "431e15910beffe3a395f63ac2c03e925a58e084218a8d71d5242f8492d44ec53",
  "account": "Exness cent (real)",
  "source": "broker-verified deals, Exness MT5 real cent account (USC / 100 = USD)",
  "tz": "UTC",
@@ -1643,7 +1643,7 @@
     "dd_now": 11.92,
     "loss_streak_now": 1,
     "loss_streak_max": 3,
-    "open_pl": 0.2,
+    "open_pl": 0.63,
     "open_count": 1,
     "first_trade": "2026-11-09"
    },
@@ -2007,9 +2007,38 @@
      "symbol": "XAUUSDc",
      "dir": "LONG",
      "opened": "2026-12-16 21:00",
-     "pl": 0.2
+     "pl": 0.63
     }
    ]
+  },
+  {
+   "key": "S10",
+   "label": "S10 - H4 RSI3",
+   "market": "FX / XAUUSD",
+   "desc": "فحص انزلاق بلوت 0.01: ربح وخسارة الصفقة أقل من سنت، اقرأ عدد الرابحة مو المبلغ",
+   "stats": {
+    "net_pl": 0.0,
+    "trades": 0,
+    "wins": 0,
+    "losses": 0,
+    "win_rate": 0.0,
+    "profit_factor": null,
+    "avg_win": 0.0,
+    "avg_loss": 0.0,
+    "best": 0.0,
+    "worst": 0.0,
+    "max_dd": 0.0,
+    "dd_now": 0.0,
+    "loss_streak_now": 0,
+    "loss_streak_max": 0,
+    "open_pl": 0,
+    "open_count": 0,
+    "first_trade": null
+   },
+   "monthly": [],
+   "curve": [],
+   "trades": [],
+   "open_trades": []
   }
  ]
 }

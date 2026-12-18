@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-18T08:20:29Z",
- "content_hash": "18bbd0e0a42abc4f18750114094fafb04cf5358ac2d2fbc26ba4ffbee7dacaaf",
+ "generated_at": "2026-12-18T08:50:29Z",
+ "content_hash": "5389c158fc694acc2017512de36faa34d2178cd55d2ecbfcd738feeacfda1718",
  "account": "Exness cent (real)",
  "source": "broker-verified deals, Exness MT5 real cent account (USC / 100 = USD)",
  "tz": "UTC",
@@ -25,7 +25,7 @@
     "dd_now": 4.2,
     "loss_streak_now": 0,
     "loss_streak_max": 6,
-    "open_pl": -0.19,
+    "open_pl": 3.79,
     "open_count": 1,
     "first_trade": "2026-11-09"
    },
@@ -851,7 +851,7 @@
      "symbol": "XAUUSDc",
      "dir": "SHORT",
      "opened": "2026-12-18 08:15",
-     "pl": -0.19
+     "pl": 3.79
     }
    ]
   },
@@ -2073,30 +2073,30 @@
    "market": "FX / XAUUSD",
    "desc": "فحص انزلاق بلوت 0.01: ربح وخسارة الصفقة أقل من سنت، اقرأ عدد الرابحة مو المبلغ",
    "stats": {
-    "net_pl": -0.0,
-    "trades": 1,
-    "wins": 0,
-    "losses": 1,
-    "win_rate": 0.0,
-    "profit_factor": 0.0,
-    "avg_win": 0.0,
+    "net_pl": 0.0,
+    "trades": 3,
+    "wins": 1,
+    "losses": 2,
+    "win_rate": 33.3,
+    "profit_factor": 1.7,
+    "avg_win": 0.01,
     "avg_loss": -0.0,
-    "best": -0.0,
+    "best": 0.01,
     "worst": -0.0,
-    "max_dd": 0.0,
+    "max_dd": 0.01,
     "dd_now": 0.0,
-    "loss_streak_now": 1,
-    "loss_streak_max": 1,
-    "open_pl": 0.0,
-    "open_count": 2,
+    "loss_streak_now": 0,
+    "loss_streak_max": 2,
+    "open_pl": 0,
+    "open_count": 0,
     "first_trade": "2026-12-18"
    },
    "monthly": [
     {
      "month": "2026-12",
-     "pl": -0.0,
-     "trades": 1,
-     "wins": 0
+     "pl": 0.01,
+     "trades": 3,
+     "wins": 1
     }
    ],
    "curve": [
@@ -2105,9 +2105,37 @@
      "date": "2026-12-18",
      "pl": -0.002,
      "cum": -0.0
+    },
+    {
+     "i": 2,
+     "date": "2026-12-18",
+     "pl": -0.003,
+     "cum": -0.01
+    },
+    {
+     "i": 3,
+     "date": "2026-12-18",
+     "pl": 0.0085,
+     "cum": 0.0
     }
    ],
    "trades": [
+    {
+     "ticket": 258992346,
+     "symbol": "USDCHFc",
+     "dir": "LONG",
+     "opened": "2026-12-18 08:00",
+     "closed": "2026-12-18 08:33",
+     "pl": 0.0085
+    },
+    {
+     "ticket": 258992352,
+     "symbol": "AUDUSDc",
+     "dir": "SHORT",
+     "opened": "2026-12-18 08:00",
+     "closed": "2026-12-18 08:27",
+     "pl": -0.003
+    },
     {
      "ticket": 258631526,
      "symbol": "USDCADc",
@@ -2117,22 +2145,7 @@
      "pl": -0.002
     }
    ],
-   "open_trades": [
-    {
-     "ticket": 258992346,
-     "symbol": "USDCHFc",
-     "dir": "LONG",
-     "opened": "2026-12-18 08:00",
-     "pl": 0.0024
-    },
-    {
-     "ticket": 258992352,
-     "symbol": "AUDUSDc",
-     "dir": "SHORT",
-     "opened": "2026-12-18 08:00",
-     "pl": 0.0017
-    }
-   ]
+   "open_trades": []
   }
  ]
 }

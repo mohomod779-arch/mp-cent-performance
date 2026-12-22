@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-22T00:50:29Z",
- "content_hash": "de4e3b9c93644f6068a476f56f2e4327e2f7709e0cb5baebdb33786055c2b384",
+ "generated_at": "2026-12-22T01:20:29Z",
+ "content_hash": "ce3f11415d27426e21380a363ae1b98ffddcedb2b61ad49b5316464cd3593e77",
  "account": "Exness cent (real)",
  "source": "broker-verified deals, Exness MT5 real cent account (USC / 100 = USD)",
  "tz": "UTC",
@@ -2107,29 +2107,29 @@
    "market": "FX / XAUUSD",
    "desc": "فحص انزلاق بلوت 0.01: ربح وخسارة الصفقة أقل من سنت، اقرأ عدد الرابحة مو المبلغ",
    "stats": {
-    "net_pl": 0.0,
-    "trades": 4,
+    "net_pl": -0.0,
+    "trades": 6,
     "wins": 1,
-    "losses": 3,
-    "win_rate": 25.0,
-    "profit_factor": 1.16,
+    "losses": 5,
+    "win_rate": 16.7,
+    "profit_factor": 0.69,
     "avg_win": 0.01,
     "avg_loss": -0.0,
     "best": 0.01,
     "worst": -0.0,
     "max_dd": 0.01,
-    "dd_now": 0.0,
-    "loss_streak_now": 1,
-    "loss_streak_max": 2,
-    "open_pl": -0.0,
-    "open_count": 3,
+    "dd_now": 0.01,
+    "loss_streak_now": 3,
+    "loss_streak_max": 3,
+    "open_pl": 0.01,
+    "open_count": 1,
     "first_trade": "2026-12-18"
    },
    "monthly": [
     {
      "month": "2026-12",
      "pl": 0.01,
-     "trades": 4,
+     "trades": 6,
      "wins": 1
     }
    ],
@@ -2157,9 +2157,37 @@
      "date": "2026-12-21",
      "pl": -0.0023,
      "cum": 0.0
+    },
+    {
+     "i": 5,
+     "date": "2026-12-22",
+     "pl": -0.003,
+     "cum": -0.0
+    },
+    {
+     "i": 6,
+     "date": "2026-12-22",
+     "pl": -0.0021,
+     "cum": -0.0
     }
    ],
    "trades": [
+    {
+     "ticket": 266121607,
+     "symbol": "USDCADc",
+     "dir": "LONG",
+     "opened": "2026-12-22 00:00",
+     "closed": "2026-12-22 00:55",
+     "pl": -0.0021
+    },
+    {
+     "ticket": 266121620,
+     "symbol": "NZDUSDc",
+     "dir": "SHORT",
+     "opened": "2026-12-22 00:00",
+     "closed": "2026-12-22 00:54",
+     "pl": -0.003
+    },
     {
      "ticket": 265300852,
      "symbol": "AUDUSDc",
@@ -2195,25 +2223,11 @@
    ],
    "open_trades": [
     {
-     "ticket": 266121607,
-     "symbol": "USDCADc",
-     "dir": "LONG",
-     "opened": "2026-12-22 00:00",
-     "pl": 0.0001
-    },
-    {
      "ticket": 266121615,
      "symbol": "AUDUSDc",
      "dir": "SHORT",
      "opened": "2026-12-22 00:00",
-     "pl": -0.0005
-    },
-    {
-     "ticket": 266121620,
-     "symbol": "NZDUSDc",
-     "dir": "SHORT",
-     "opened": "2026-12-22 00:00",
-     "pl": -0.0014
+     "pl": 0.0051
     }
    ]
   }

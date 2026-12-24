@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-24T10:50:29Z",
- "content_hash": "88e8e929d543b8d9e69b946b99d3bec73cbc66e4d204776c3818942d776d385e",
+ "generated_at": "2026-12-24T16:20:29Z",
+ "content_hash": "abb80446e40b1b75e9e3a299072572ef655ee522beb5980bac3e8b9cb5802a3e",
  "account": "Exness cent (real)",
  "source": "broker-verified deals, Exness MT5 real cent account (USC / 100 = USD)",
  "tz": "UTC",
@@ -2192,18 +2192,18 @@
    "desc": "فحص انزلاق بلوت 0.01: ربح وخسارة الصفقة أقل من سنت، اقرأ عدد الرابحة مو المبلغ",
    "stats": {
     "net_pl": 0.0,
-    "trades": 7,
+    "trades": 8,
     "wins": 2,
-    "losses": 5,
-    "win_rate": 28.6,
-    "profit_factor": 1.34,
+    "losses": 6,
+    "win_rate": 25.0,
+    "profit_factor": 1.08,
     "avg_win": 0.01,
     "avg_loss": -0.0,
     "best": 0.01,
     "worst": -0.0,
     "max_dd": 0.01,
     "dd_now": 0.0,
-    "loss_streak_now": 0,
+    "loss_streak_now": 1,
     "loss_streak_max": 3,
     "open_pl": 0,
     "open_count": 0,
@@ -2213,7 +2213,7 @@
     {
      "month": "2026-12",
      "pl": 0.02,
-     "trades": 7,
+     "trades": 8,
      "wins": 2
     }
    ],
@@ -2259,9 +2259,23 @@
      "date": "2026-12-22",
      "pl": 0.0081,
      "cum": 0.0
+    },
+    {
+     "i": 8,
+     "date": "2026-12-24",
+     "pl": -0.003,
+     "cum": 0.0
     }
    ],
    "trades": [
+    {
+     "ticket": 274545276,
+     "symbol": "EURUSDc",
+     "dir": "SHORT",
+     "opened": "2026-12-24 16:00",
+     "closed": "2026-12-24 16:05",
+     "pl": -0.003
+    },
     {
      "ticket": 266121615,
      "symbol": "AUDUSDc",

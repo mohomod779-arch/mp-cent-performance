@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-24T10:20:29Z",
- "content_hash": "ddf61a06db20c109a79fe73d5e983a9e29ceafd1ebbcbb39ebe16581214fdc30",
+ "generated_at": "2026-12-24T10:50:29Z",
+ "content_hash": "88e8e929d543b8d9e69b946b99d3bec73cbc66e4d204776c3818942d776d385e",
  "account": "Exness cent (real)",
  "source": "broker-verified deals, Exness MT5 real cent account (USC / 100 = USD)",
  "tz": "UTC",
@@ -11,22 +11,22 @@
    "market": "XAUUSD",
    "desc": "ذهب، جلستا لندن ونيويورك",
    "stats": {
-    "net_pl": 41.87,
-    "trades": 63,
-    "wins": 29,
-    "losses": 34,
-    "win_rate": 46.0,
-    "profit_factor": 1.27,
-    "avg_win": 6.75,
-    "avg_loss": -4.53,
+    "net_pl": 38.36,
+    "trades": 65,
+    "wins": 30,
+    "losses": 35,
+    "win_rate": 46.2,
+    "profit_factor": 1.24,
+    "avg_win": 6.58,
+    "avg_loss": -4.54,
     "best": 13.12,
     "worst": -5.0,
     "max_dd": 31.21,
-    "dd_now": 11.08,
-    "loss_streak_now": 3,
+    "dd_now": 14.59,
+    "loss_streak_now": 0,
     "loss_streak_max": 6,
-    "open_pl": -3.53,
-    "open_count": 2,
+    "open_pl": 0,
+    "open_count": 0,
     "first_trade": "2026-11-09"
    },
    "monthly": [
@@ -38,9 +38,9 @@
     },
     {
      "month": "2026-12",
-     "pl": 39.66,
-     "trades": 34,
-     "wins": 17
+     "pl": 36.15,
+     "trades": 36,
+     "wins": 18
     }
    ],
    "curve": [
@@ -421,9 +421,37 @@
      "date": "2026-12-24",
      "pl": -4.95,
      "cum": 41.87
+    },
+    {
+     "i": 64,
+     "date": "2026-12-24",
+     "pl": -4.96,
+     "cum": 36.91
+    },
+    {
+     "i": 65,
+     "date": "2026-12-24",
+     "pl": 1.45,
+     "cum": 38.36
     }
    ],
    "trades": [
+    {
+     "ticket": 273604011,
+     "symbol": "XAUUSDc",
+     "dir": "SHORT",
+     "opened": "2026-12-24 09:30",
+     "closed": "2026-12-24 10:25",
+     "pl": 1.45
+    },
+    {
+     "ticket": 273664060,
+     "symbol": "XAUUSDc",
+     "dir": "LONG",
+     "opened": "2026-12-24 10:05",
+     "closed": "2026-12-24 10:20",
+     "pl": -4.96
+    },
     {
      "ticket": 273465112,
      "symbol": "XAUUSDc",
@@ -929,22 +957,7 @@
      "pl": 5.29
     }
    ],
-   "open_trades": [
-    {
-     "ticket": 273604011,
-     "symbol": "XAUUSDc",
-     "dir": "SHORT",
-     "opened": "2026-12-24 09:30",
-     "pl": 0.58
-    },
-    {
-     "ticket": 273664060,
-     "symbol": "XAUUSDc",
-     "dir": "LONG",
-     "opened": "2026-12-24 10:05",
-     "pl": -4.11
-    }
-   ]
+   "open_trades": []
   },
   {
    "key": "S9",

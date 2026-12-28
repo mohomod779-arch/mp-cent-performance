@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-28T09:20:29Z",
- "content_hash": "e4d2c32434dae85c7f5e7702ae2a1dc150256e2f663554a644703cc360a87cf0",
+ "generated_at": "2026-12-28T09:50:29Z",
+ "content_hash": "9b054837fe27da469d6e66175b640f01a8cdb68c49710528517565306f061776",
  "account": "Exness cent (real)",
  "source": "broker-verified deals, Exness MT5 real cent account (USC / 100 = USD)",
  "tz": "UTC",
@@ -25,7 +25,7 @@
     "dd_now": 14.59,
     "loss_streak_now": 0,
     "loss_streak_max": 6,
-    "open_pl": -1.9,
+    "open_pl": -2.65,
     "open_count": 1,
     "first_trade": "2026-11-09"
    },
@@ -963,7 +963,7 @@
      "symbol": "XAUUSDc",
      "dir": "SHORT",
      "opened": "2026-12-28 09:00",
-     "pl": -1.9
+     "pl": -2.65
     }
    ]
   },

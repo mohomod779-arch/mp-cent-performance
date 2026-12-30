@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-30T14:50:30Z",
- "content_hash": "99396862395f23de2529e331fb4e02ea27594e1b1006bbbb2d38af3c4d0bf23c",
+ "generated_at": "2026-12-30T15:20:30Z",
+ "content_hash": "f0adced1326b3bd91dada32900fa30db62975b17d50ff1f7a2e502810991b5a3",
  "account": "Exness cent (real)",
  "source": "broker-verified deals, Exness MT5 real cent account (USC / 100 = USD)",
  "tz": "UTC",
@@ -11,22 +11,22 @@
    "market": "XAUUSD",
    "desc": "ذهب، جلستا لندن ونيويورك",
    "stats": {
-    "net_pl": 42.58,
-    "trades": 71,
-    "wins": 33,
+    "net_pl": 52.24,
+    "trades": 72,
+    "wins": 34,
     "losses": 38,
-    "win_rate": 46.5,
-    "profit_factor": 1.25,
-    "avg_win": 6.56,
+    "win_rate": 47.2,
+    "profit_factor": 1.3,
+    "avg_win": 6.65,
     "avg_loss": -4.57,
     "best": 13.12,
     "worst": -5.0,
     "max_dd": 31.21,
-    "dd_now": 10.37,
-    "loss_streak_now": 1,
+    "dd_now": 0.71,
+    "loss_streak_now": 0,
     "loss_streak_max": 6,
-    "open_pl": 5.78,
-    "open_count": 1,
+    "open_pl": 0,
+    "open_count": 0,
     "first_trade": "2026-11-09"
    },
    "monthly": [
@@ -38,9 +38,9 @@
     },
     {
      "month": "2026-12",
-     "pl": 40.37,
-     "trades": 42,
-     "wins": 21
+     "pl": 50.03,
+     "trades": 43,
+     "wins": 22
     }
    ],
    "curve": [
@@ -469,9 +469,23 @@
      "date": "2026-12-30",
      "pl": -4.97,
      "cum": 42.58
+    },
+    {
+     "i": 72,
+     "date": "2026-12-30",
+     "pl": 9.66,
+     "cum": 52.24
     }
    ],
    "trades": [
+    {
+     "ticket": 285859918,
+     "symbol": "XAUUSDc",
+     "dir": "LONG",
+     "opened": "2026-12-30 13:50",
+     "closed": "2026-12-30 14:58",
+     "pl": 9.66
+    },
     {
      "ticket": 285086222,
      "symbol": "XAUUSDc",
@@ -1041,15 +1055,7 @@
      "pl": 5.29
     }
    ],
-   "open_trades": [
-    {
-     "ticket": 285859918,
-     "symbol": "XAUUSDc",
-     "dir": "LONG",
-     "opened": "2026-12-30 13:50",
-     "pl": 5.78
-    }
-   ]
+   "open_trades": []
   },
   {
    "key": "S9",

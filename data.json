@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-31T14:50:29Z",
- "content_hash": "d6d7751bfbbb141b12274f69c1b3b9cc36745a7a24a493b24d9c2a05afc8710a",
+ "generated_at": "2026-12-31T15:20:29Z",
+ "content_hash": "60b0fea2174794fa1ef031f44667cba6500546fbe76bd9cb603078bb93d6a301",
  "account": "Exness cent (real)",
  "source": "broker-verified deals, Exness MT5 real cent account (USC / 100 = USD)",
  "tz": "UTC",
@@ -1415,22 +1415,22 @@
    "market": "NAS100",
    "desc": "ناسداك، صفقات يومية قليلة",
    "stats": {
-    "net_pl": 15.6,
-    "trades": 7,
+    "net_pl": 10.63,
+    "trades": 8,
     "wins": 4,
-    "losses": 3,
-    "win_rate": 57.1,
-    "profit_factor": 2.05,
+    "losses": 4,
+    "win_rate": 50.0,
+    "profit_factor": 1.54,
     "avg_win": 7.61,
     "avg_loss": -4.95,
     "best": 9.77,
     "worst": -5.03,
-    "max_dd": 5.03,
-    "dd_now": 4.98,
-    "loss_streak_now": 1,
-    "loss_streak_max": 1,
-    "open_pl": -2.25,
-    "open_count": 1,
+    "max_dd": 9.95,
+    "dd_now": 9.95,
+    "loss_streak_now": 2,
+    "loss_streak_max": 2,
+    "open_pl": 0,
+    "open_count": 0,
     "first_trade": "2026-11-19"
    },
    "monthly": [
@@ -1442,8 +1442,8 @@
     },
     {
      "month": "2026-12",
-     "pl": 2.76,
-     "trades": 4,
+     "pl": -2.21,
+     "trades": 5,
      "wins": 2
     }
    ],
@@ -1489,9 +1489,23 @@
      "date": "2026-12-22",
      "pl": -4.98,
      "cum": 15.6
+    },
+    {
+     "i": 8,
+     "date": "2026-12-31",
+     "pl": -4.97,
+     "cum": 10.63
     }
    ],
    "trades": [
+    {
+     "ticket": 288883045,
+     "symbol": "USTECc",
+     "dir": "SHORT",
+     "opened": "2026-12-31 14:45",
+     "closed": "2026-12-31 14:59",
+     "pl": -4.97
+    },
     {
      "ticket": 268473952,
      "symbol": "USTECc",
@@ -1549,15 +1563,7 @@
      "pl": -5.03
     }
    ],
-   "open_trades": [
-    {
-     "ticket": 288883045,
-     "symbol": "USTECc",
-     "dir": "SHORT",
-     "opened": "2026-12-31 14:45",
-     "pl": -2.25
-    }
-   ]
+   "open_trades": []
   },
   {
    "key": "S11",
